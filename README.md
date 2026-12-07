@@ -1,6 +1,6 @@
 # react-native-orientation-manager
 
-Lock and observe screen orientation on iOS and Android. Built as a TurboModule for the React Native New Architecture. It replaces [`react-native-orientation-locker`](https://github.com/wonday/react-native-orientation-locker).
+Lock and observe screen orientation on iOS and Android. Built as a TurboModule for the React Native New Architecture.
 
 - Typed values instead of string constants, getters that return right away, listeners that return a subscription
 - Hooks, including a screen-scoped lock that restores the previous lock on unmount
